@@ -18,6 +18,19 @@ My experience and interests include backend and fullstack development, identity 
 
 ### 🚀 Featured Projects
 
+**[Logistics Tender Workflow](https://github.com/erata/logistics-tender-demo)** — .NET 10 · Blazor · Azure
+
+A logistics procurement case study: buyers compare carrier offers, award exactly one and turn it into a contract with a simulated digital signature. Built with ASP.NET Core, Blazor Interactive Server, EF Core, PostgreSQL and Azure (Blob Storage, Service Bus, Container Apps).
+
+The project demonstrates:
+
+- Concurrency-safe awards with row locks, optimistic concurrency and a partial unique index, proven by deterministic tests
+- Idempotent processing of duplicate signature events, also through an Azure Service Bus queue with dead-lettering
+- Write-once contract archive in Azure Blob Storage, managed identity instead of keys, Bicep templates for Azure Container Apps
+- Azure locally: Azurite and the Service Bus emulator, used by the integration tests through Testcontainers
+- OpenTelemetry traces, metrics and logs with Grafana, Prometheus, Jaeger and Loki
+- Keycloak login with OpenID Connect, xUnit, bUnit and Playwright tests, Docker, Kubernetes, CodeQL and Trivy in GitHub Actions
+
 **[VirtualBank — Permission-Aware AI Banking Assistant](https://github.com/erata/virtual-bank-agent)**
 
 A security-focused, fullstack banking reference application built with ASP.NET Core, Angular, Keycloak, PostgreSQL and Semantic Kernel.
