@@ -61,7 +61,7 @@ My professional experience includes enterprise software development, backend and
 
 I focus on building secure, maintainable systems and improving existing applications through modern architectures and automated testing.
 
-Alongside my professional work, I explore AI integration, security-focused system design and backend performance engineering through independent projects such as [VirtualBank](https://github.com/erata/virtual-bank-agent) and [Backend Engineering Lab](https://github.com/erata/backend-engineering-lab).
+Alongside my professional work, I explore AI integration, security-focused system design and backend performance engineering through independent projects such as [VirtualBank](https://github.com/erata/virtual-bank-agent), [Logistics Tender Workflow](https://github.com/erata/logistics-tender-demo) and [Backend Engineering Lab](https://github.com/erata/backend-engineering-lab).
 
 ### ✍️ Technical Writing
 
